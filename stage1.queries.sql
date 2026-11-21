@@ -1,4 +1,4 @@
--- Stage 1 sample pull. Run this SELECT for the proposal's row count.
+-- Stage 1 sample pull. SELECT for the proposal's row count.
 SELECT
     g.app_id,
     g.game_title,

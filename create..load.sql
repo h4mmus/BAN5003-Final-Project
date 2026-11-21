@@ -1,5 +1,4 @@
--- Run in your team's project database. This script creates and loads both tables.
--- Re-running refreshes the same ten App IDs with the saved data.
+--Creates and loads both tables.
 BEGIN;
 
 CREATE TABLE IF NOT EXISTS steam_store_pages (
