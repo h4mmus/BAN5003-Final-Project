@@ -10,5 +10,4 @@ Other contributing factors: Differences between games, such as genre and audienc
 Insufficient grounds for a policy change: The available results do not establish that removing or changing the disclosure policy would improve positive-review rates.
 Maintaining the current policy is therefore a cautious recommendation. Our findings do not provide sufficient statistical evidence to justify changing it based on game review percentages alone.
 
-Human edits: Record any changes you make before using the email.
-
+Human edits: I recommend...
