@@ -4,6 +4,7 @@
 ## Install
 
 To install a venv, you will go into your terminal and write this command
+
 '''
 python -m venv [venv name]
 '''
