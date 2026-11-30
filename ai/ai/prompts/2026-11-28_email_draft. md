@@ -14,16 +14,14 @@ The regression coefficient was −8.01 percentage points, indicating that games 
 However, the results do not provide statistically significant evidence of a difference between the two groups. The 95% confidence interval ranged from −31.67 to 15.66 percentage points and included zero. 
 The p-value was 0.4886, which is above the conventional 0.05 significance threshold.
 
-For Steam, these findings do not establish that visible AI disclosures are associated with lower positive-review percentages. 
-They also do not establish that the two groups are equivalent. The results should be interpreted cautiously because the analysis included only 22 games.
+For Steam, these findings do not establish that visible AI disclosures are associated with lower positive-review percentages. They also do not establish that the two groups are equivalent. The results should be interpreted cautiously because the analysis included only 22 games.
 
 Human edits: 
 To examine whether games with a visible AI disclosure had different percentages of positive reviews than games with no disclosure observed, a linear regression model was used to examine whether games with a visible AI disclosure had different percentages of positive reviews than games with no disclosure observed.
 
 Using a sample of 22 games, 11 with an AI disclosure and 11 without and AI disclosure, the analysis revealed that every game with a visible AI disclosure tended to have lower positive-review percentages and every game without a visible AI disclosure tended to have higher positive-review percentages.
 
-However, the 95% confidence interval from −31.67 to 15.66 includes zero and the p-value is larger than the significance level of 0.05. 
-These results do not provide statistically significant evidence of a difference between the two groups.
+However, the 95% confidence interval from −31.67 to 15.66 includes zero and the p-value is larger than the significance level of 0.05. These results do not provide statistically significant evidence of a difference between the two groups.
 
 For Steam, these findings do not establish that visible AI disclosures are associated with lower positive-review percentages. They also do not establish that the two groups are equivalent. The results should be interpreted cautiously because the analysis included only 22 games.
 
