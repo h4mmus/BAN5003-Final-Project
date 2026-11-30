@@ -9,25 +9,25 @@ To install a venv, you will go into your terminal and write this command
 python -m venv [venv name]
 ```
 The dependencies needed are
-- (Scikit-learn)[https://scikit-learn.org/stable/]
+- [Scikit-learn](https://scikit-learn.org/stable/)
 ```
 pip install -U scikit-learn
 ```
-- (Numphy)[https://numpy.org/]
+- [Numphy](https://numpy.org/)
 ```
 pip install numpy
 ```
-- (Matplotlib)[https://matplotlib.org/]
+- [Matplotlib](https://matplotlib.org/)
 ```
 pip install matplotlib
 ```
-- (SQLite)[https://www.sqlite.org/]
+- [SQLite](https://www.sqlite.org/)
   - Comes with python
-- (Pandas)[https://pandas.pydata.org/]
+- [Pandas](https://pandas.pydata.org/)
 ```
 pip install pandas
 ```
-- (Statsmodels)[https://www.statsmodels.org/stable/index.html]
+- [Statsmodels](https://www.statsmodels.org/stable/index.html)
 ```
 python -m pip install statsmodels
 ```
