@@ -5,7 +5,7 @@ The other 11 games with no disclosure observed averaged 78.63%. The regression c
 Draft an email that explains to the CFO in business language what the results of the analysis mean for the company.  
 Stick to the data known, do not invent anything. Finally refuse to add information if it is not given. Make the email at most 250 words long.
 
-Response: 
+Response:
 We conducted a linear regression analysis to examine whether games with a visible AI disclosure had different percentages of positive reviews than games with no disclosure observed.
 
 In our sample of 22 games, the 11 games with a visible AI disclosure averaged 70.62% positive reviews. The 11 games with no disclosure observed averaged 78.63%. 
