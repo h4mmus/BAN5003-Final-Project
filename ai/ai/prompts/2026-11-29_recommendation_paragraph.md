@@ -8,9 +8,9 @@ Response: I recommend maintaining Steam's current AI disclosure policy. We used 
 
 The model and the baseline achieved the same accuracy on the test set. The baseline always predicted the most common category in the training data. Therefore, the logistic regression model did not demonstrate an improvement over this simpler approach. The following considerations support maintaining the current policy rather than changing it based on these findings:
 
-- **Limited predictive improvement: The logistic regression model performed no better than the baseline.
-- **Insufficient evidence for a policy change: The analysis does not demonstrate that changing the AI disclosure policy would improve game reception.
-- **Cautious recommendation: Given the available findings, there is insufficient evidence to justify changing the current disclosure policy based on review percentages alone.
+- **Limited predictive improvement:**  The logistic regression model performed no better than the baseline.
+- **Insufficient evidence for a policy change:**  The analysis does not demonstrate that changing the AI disclosure policy would improve game reception.
+- **Cautious recommendation:**  Given the available findings, there is insufficient evidence to justify changing the current disclosure policy based on review percentages alone.
 
 Maintaining the current policy is therefore a cautious recommendation based on the limitations of the available analysis.
 
